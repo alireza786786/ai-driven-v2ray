@@ -3,8 +3,10 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/goodbaye_filtering
 #profile-web-page-url: https://github.com/alireza786786/ai-driven-v2ray
-# @Goodbaye_filtering — TAIWAN (TW) — 1 configs
+# @Goodbaye_filtering — TAIWAN (TW) — 3 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://91ad30e9-ab06-4b4c-9fb9-1c2aa97d8b3a@152.32.167.33:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.amazon.com&fp=firefox&flow=xtls-rprx-vision&sid=cff998a4&pbk=Q8QwBSGN6J-FqgDV1pYNm0VThS_xNRyQ3DPPa9YZ3j4#TW 🇹🇼 | @Goodbaye_filtering | 15EA4E
+vless://6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35@103.246.219.152:443?security=reality&encryption=none&pbk=QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=5524f861c3b5d537#TW 🇹🇼 | @Goodbaye_filtering | FA6D4E
+vless://6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35@sky1.tw.fastline0927.com:443?flow=xtls-rprx-vision&fp=chrome&pbk=QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg&security=reality&sid=5524f861c3b5d537&sni=www.apple.com&type=tcp#TW 🇹🇼 | @Goodbaye_filtering | B4C87A
+vless://6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35@sky1.tw.fastline0927.com:443?flow=xtls-rprx-vision&fp=chrome&host=www.apple.com&path=%2F&pbk=QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg&security=reality&sid=5524f861c3b5d537&sni=www.apple.com&type=tcp#TW 🇹🇼 | @Goodbaye_filtering | 904F9A

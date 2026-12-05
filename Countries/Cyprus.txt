@@ -1,10 +1,10 @@
-#profile-title: @Goodbaye_filtering — ARMENIA (AM)
+#profile-title: @Goodbaye_filtering — CYPRUS (CY)
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/goodbaye_filtering
 #profile-web-page-url: https://github.com/alireza786786/ai-driven-v2ray
-# @Goodbaye_filtering — ARMENIA (AM) — 1 configs
+# @Goodbaye_filtering — CYPRUS (CY) — 1 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://f667a096-5231-4cfb-8759-92bb32473139@77.91.68.70:55983?security=reality&encryption=none&pbk=nWQ7b9l9X6N3PrXLgIzOvMM8iSYrqjVHEb9ikWxqYSg&headerType=none&type=tcp&sni=yahoo.com&sid=0e#AM 🇦🇲 | @Goodbaye_filtering | 476AF1
+vless://71748931-046a-4b26-a61f-81f87950fda5@104.239.72.33:2087?security=tls&type=ws&path=%2F&host=vpn.parsvisit.org&alpn=http%2F1.1%2Ch3%2Ch2&sni=vpn.parsvisit.org&fp=chrome&encryption=none#CY 🇨🇾 | @Goodbaye_filtering | EFD108

@@ -1,11 +1,11 @@
 {
   "brand": "@Goodbaye_filtering",
   "generator": "Goodbaye_filteringBot aggregator",
-  "updated_at": "2026-10-31T05:40:00.611331+00:00",
-  "updated_at_unix": 1793425200,
-  "next_update_eta": "2026-10-31T06:10:00.611331+00:00",
+  "updated_at": "2026-12-05T19:20:10.211518+00:00",
+  "updated_at_unix": 1796498410,
+  "next_update_eta": "2026-12-05T19:50:10.211518+00:00",
   "update_interval_minutes": 30,
-  "elapsed_seconds": 24.4,
+  "elapsed_seconds": 23.6,
   "raw_base": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main",
   "cdn_base": "https://cdn.jsdelivr.net/gh/alireza786786/ai-driven-v2ray@main",
   "primary_base": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main",
@@ -23,19 +23,18 @@
   },
   "categories": {
     "all": {
-      "unique": 11121,
+      "unique": 9985,
       "broken": 1,
-      "duplicates": 9182,
-      "total_fetched": 20323,
-      "active_sources": 11,
+      "duplicates": 7738,
+      "total_fetched": 17730,
+      "active_sources": 9,
       "protocols": {
-        "vless": 4616,
-        "vmess": 3580,
-        "trojan": 1694,
-        "shadowsocks": 996,
-        "hysteria2": 227,
-        "socks": 7,
-        "shadowsocksr": 1
+        "vmess": 4950,
+        "vless": 3866,
+        "shadowsocks": 763,
+        "trojan": 227,
+        "hysteria2": 176,
+        "tuic": 3
       },
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/all/configs.txt",
@@ -49,18 +48,18 @@
       }
     },
     "heavy": {
-      "unique": 6970,
+      "unique": 4635,
       "broken": 1,
-      "duplicates": 5849,
-      "total_fetched": 12839,
-      "active_sources": 4,
+      "duplicates": 4329,
+      "total_fetched": 8969,
+      "active_sources": 3,
       "protocols": {
-        "vless": 4078,
-        "trojan": 1505,
-        "shadowsocks": 969,
-        "vmess": 382,
-        "hysteria2": 35,
-        "shadowsocksr": 1
+        "vless": 3366,
+        "shadowsocks": 666,
+        "vmess": 364,
+        "trojan": 210,
+        "hysteria2": 26,
+        "tuic": 3
       },
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/heavy/configs.txt",
@@ -74,18 +73,17 @@
       }
     },
     "light": {
-      "unique": 5407,
+      "unique": 6291,
       "broken": 0,
-      "duplicates": 2077,
-      "total_fetched": 7484,
-      "active_sources": 7,
+      "duplicates": 2468,
+      "total_fetched": 8761,
+      "active_sources": 6,
       "protocols": {
-        "vmess": 3501,
-        "vless": 1122,
-        "trojan": 346,
-        "shadowsocks": 232,
-        "hysteria2": 199,
-        "socks": 7
+        "vmess": 4909,
+        "vless": 857,
+        "shadowsocks": 348,
+        "hysteria2": 157,
+        "trojan": 20
       },
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/light/configs.txt",
@@ -100,47 +98,44 @@
     }
   },
   "protocols": {
-    "vless": 4616,
-    "vmess": 3580,
-    "trojan": 1694,
-    "shadowsocks": 996,
-    "hysteria2": 227,
-    "socks": 7,
-    "shadowsocksr": 1,
+    "vmess": 4950,
+    "vless": 3866,
+    "shadowsocks": 763,
+    "trojan": 227,
+    "hysteria2": 176,
+    "tuic": 3,
+    "shadowsocksr": 0,
     "hysteria": 0,
-    "tuic": 0,
     "wireguard": 0,
     "juicity": 0,
     "anytls": 0,
     "snell": 0,
-    "mieru": 0
+    "mieru": 0,
+    "socks": 0
   },
   "protocol_files": {
     "vless": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/protocols/vless.txt",
     "vmess": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/protocols/vmess.txt",
     "trojan": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/protocols/trojan.txt",
     "shadowsocks": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/protocols/shadowsocks.txt",
-    "shadowsocksr": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/protocols/shadowsocksr.txt",
     "hysteria2": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/protocols/hysteria2.txt",
-    "socks": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/protocols/socks.txt"
+    "tuic": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/protocols/tuic.txt"
   },
   "protocol_files_base64": {
     "vless": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/protocols/vless_base64.txt",
     "vmess": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/protocols/vmess_base64.txt",
     "trojan": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/protocols/trojan_base64.txt",
     "shadowsocks": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/protocols/shadowsocks_base64.txt",
-    "shadowsocksr": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/protocols/shadowsocksr_base64.txt",
     "hysteria2": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/protocols/hysteria2_base64.txt",
-    "socks": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/protocols/socks_base64.txt"
+    "tuic": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/protocols/tuic_base64.txt"
   },
   "protocol_files_mirror": {
     "vless": "https://cdn.jsdelivr.net/gh/alireza786786/ai-driven-v2ray@main/protocols/vless.txt",
     "vmess": "https://cdn.jsdelivr.net/gh/alireza786786/ai-driven-v2ray@main/protocols/vmess.txt",
     "trojan": "https://cdn.jsdelivr.net/gh/alireza786786/ai-driven-v2ray@main/protocols/trojan.txt",
     "shadowsocks": "https://cdn.jsdelivr.net/gh/alireza786786/ai-driven-v2ray@main/protocols/shadowsocks.txt",
-    "shadowsocksr": "https://cdn.jsdelivr.net/gh/alireza786786/ai-driven-v2ray@main/protocols/shadowsocksr.txt",
     "hysteria2": "https://cdn.jsdelivr.net/gh/alireza786786/ai-driven-v2ray@main/protocols/hysteria2.txt",
-    "socks": "https://cdn.jsdelivr.net/gh/alireza786786/ai-driven-v2ray@main/protocols/socks.txt"
+    "tuic": "https://cdn.jsdelivr.net/gh/alireza786786/ai-driven-v2ray@main/protocols/tuic.txt"
   },
   "archive": {
     "all_broken": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/archive/all_broken.txt",
@@ -152,14 +147,14 @@
     "light_count": 8,
     "heavy_count": 5,
     "total_count": 13,
-    "healthy": 11,
+    "healthy": 9,
     "unhealthy": 0,
     "health_url": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/health.json",
     "health_url_mirror": "https://cdn.jsdelivr.net/gh/alireza786786/ai-driven-v2ray@main/health.json"
   },
   "cascade_categories": {
     "verified": {
-      "unique": 1599,
+      "unique": 978,
       "criterion": "a real proxied request succeeded in ALL rounds of this run",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/verified/configs.txt",
@@ -173,7 +168,7 @@
       }
     },
     "fast": {
-      "unique": 1065,
+      "unique": 696,
       "criterion": "verified AND median delay across all rounds is under the threshold",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/fast/configs.txt",
@@ -187,7 +182,7 @@
       }
     },
     "secure": {
-      "unique": 1163,
+      "unique": 549,
       "criterion": "verified AND forward secrecy ((EC)DHE via TLS/REALITY/QUIC) AND certificate validation not disabled",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/secure/configs.txt",
@@ -208,8 +203,8 @@
     "url_mirror": "https://cdn.jsdelivr.net/gh/alireza786786/ai-driven-v2ray@main/top100.txt"
   },
   "countries": {
-    "count": 53,
-    "configs": 1599,
+    "count": 40,
+    "configs": 978,
     "source": "verified",
     "criterion": "verified configs grouped by the server's country (GeoIP); one .txt per country",
     "index": "https://raw.githubusercontent.com/alireza786786/ai-driven-v2ray/main/Countries/index.json",
