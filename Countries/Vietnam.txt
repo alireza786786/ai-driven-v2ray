@@ -3,8 +3,10 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/goodbaye_filtering
 #profile-web-page-url: https://github.com/alireza786786/ai-driven-v2ray
-# @Goodbaye_filtering — VIETNAM (VN) — 1 configs
+# @Goodbaye_filtering — VIETNAM (VN) — 3 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?security=none&type=raw&encryption=none#VN 🇻🇳 | @Goodbaye_filtering | DE68F9
+vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?security=none&type=raw#VN 🇻🇳 | @Goodbaye_filtering | DE68F9
+vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@leviko-vn7994.shopingggg.ir:2086?security=none&type=tcp#VN 🇻🇳 | @Goodbaye_filtering | 908141
+vless://f592a058-bfb6-447e-b849-fd169b65b301@103.162.14.250:25272?security=reality&encryption=none&pbk=G5fbtso9OktJfpHqg7demmUt8zfjnnEAL_QDRqvOzEU&headerType=http&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=f3a10622fe#VN 🇻🇳 | @Goodbaye_filtering | CC41E0
