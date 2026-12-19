@@ -3,9 +3,13 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/goodbaye_filtering
 #profile-web-page-url: https://github.com/alireza786786/ai-driven-v2ray
-# @Goodbaye_filtering — SOUTH AFRICA (ZA) — 2 configs
+# @Goodbaye_filtering — SOUTH AFRICA (ZA) — 6 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#ZA 🇿🇦 | @Goodbaye_filtering | 4A412B
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYc3k4T3g0eU9WM3hMbHB4dGp6czNY@102.133.165.160:16233#ZA 🇿🇦 | @Goodbaye_filtering | 6BDFB5
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZWTh4aDd5Um1IUW13cVdm@102.133.229.172:443#ZA 🇿🇦 | @Goodbaye_filtering | 2527DC
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.217.207.9:19999#ZA 🇿🇦 | @Goodbaye_filtering | 964C93
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.217.207.18:19999#ZA 🇿🇦 | @Goodbaye_filtering | C87310
+vmess://eyJ2IjpudWxsLCJwcyI6IlpBIPCfh7/wn4emIHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IEQ4MDY1NSIsImFkZCI6IjIxNy4yMTcuMjA3LjgiLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsLCJuYW1lIjoiWkEg8J+Hv/Cfh6YgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgRDgwNjU1In0=
+vmess://eyJ2IjoiMiIsInBzIjoiWkEg8J+Hv/Cfh6YgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgQkI2OUQyIiwiYWRkIjoiMjE3LjIxNy4yMDcuMTciLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==

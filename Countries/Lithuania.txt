@@ -3,10 +3,13 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/goodbaye_filtering
 #profile-web-page-url: https://github.com/alireza786786/ai-driven-v2ray
-# @Goodbaye_filtering — LITHUANIA (LT) — 3 configs
+# @Goodbaye_filtering — LITHUANIA (LT) — 6 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-trojan://humanity@88.216.69.253:443?path=/assignment&security=tls&alpn=http/1.1&insecure=0&host=www.pleadcourt.org&type=ws&allowInsecure=0&sni=www.pleadcourt.org#LT 🇱🇹 | @Goodbaye_filtering | 658201
-trojan://humanity@212.24.104.79:2053?security=tls&sni=www.calmlunch.com&type=ws&host=www.calmlunch.com&path=%2Fassignment&allowInsecure=0#LT 🇱🇹 | @Goodbaye_filtering | 46A7F8
-trojan://humanity@195.181.244.216:443?path=/assignment&security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=www.calmlunch.com#LT 🇱🇹 | @Goodbaye_filtering | 529EF5
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@87.86.208.18:19999#LT 🇱🇹 | @Goodbaye_filtering | 523208
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#LT 🇱🇹 | @Goodbaye_filtering | 085403
+vmess://eyJhZGQiOiI4Ny44Ni4yMDguMTUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiTFQg8J+HsfCfh7kgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgNjdCNDM5IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjExMzcxLCJwcyI6IkxUIPCfh7Hwn4e5IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDY3QjQzOSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.7:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#LT 🇱🇹 | @Goodbaye_filtering | 2395B6
+vmess://eyJ2IjpudWxsLCJwcyI6IkxUIPCfh7Hwn4e5IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDk2NEIzNiIsImFkZCI6Ijg3Ljg2LjIwOC44IiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOm51bGwsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbCwibmFtZSI6IkxUIPCfh7Hwn4e5IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDk2NEIzNiJ9
+vmess://eyJ2IjoiMiIsInBzIjoiTFQg8J+HsfCfh7kgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgM0Y2REFEIiwiYWRkIjoiODcuODYuMjA4LjE1IiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9

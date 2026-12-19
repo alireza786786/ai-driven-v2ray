@@ -1,0 +1,16 @@
+#profile-title: @Goodbaye_filtering — SLOVAKIA (SK)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/goodbaye_filtering
+#profile-web-page-url: https://github.com/alireza786786/ai-driven-v2ray
+# @Goodbaye_filtering — SLOVAKIA (SK) — 7 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.83.150.9:19999#SK 🇸🇰 | @Goodbaye_filtering | DCFABD
+vmess://eyJhZGQiOiIxNzguODMuMTUwLjYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmFtZSI6IlNLIPCfh7jwn4ewIHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IEY4MjFENyIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoxMTM3MSwicHMiOiJTSyDwn4e48J+HsCB8IEBHb29kYmF5ZV9maWx0ZXJpbmcgfCBGODIxRDciLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
+vmess://eyJhZGQiOiIxNzguODMuMTUwLjgiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmFtZSI6IlNLIPCfh7jwn4ewIHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IEY2N0NFQyIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IlNLIPCfh7jwn4ewIHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IEY2N0NFQyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
+vmess://eyJ2IjpudWxsLCJwcyI6IlNLIPCfh7jwn4ewIHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IEEzQUQ0MiIsImFkZCI6IjIxNy43OS4xMTkuNjciLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6IiIsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbCwibmFtZSI6IlNLIPCfh7jwn4ewIHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IEEzQUQ0MiJ9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#SK 🇸🇰 | @Goodbaye_filtering | 19724B
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-sk5890.shopingggg.ir:52014?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#SK 🇸🇰 | @Goodbaye_filtering | F2A5C9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#SK 🇸🇰 | @Goodbaye_filtering | AEA4F5

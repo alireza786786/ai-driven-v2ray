@@ -1,0 +1,8 @@
+#profile-title: @Goodbaye_filtering — HYSTERIA
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/goodbaye_filtering
+#profile-web-page-url: https://github.com/alireza786786/ai-driven-v2ray
+# @Goodbaye_filtering — hysteria — 2 configs
+hysteria://163.172.117.163:36699?alpn=h3&auth_str=dongtaiwang.com&downmbps=55&obfsParam=&insecure=1&peer=bing.com&upmbps=11#FR 🇫🇷 | @Goodbaye_filtering | 21AEFE
+hysteria://62.210.124.132:24667?alpn=h3&auth_str=dongtaiwang.com&downmbps=55&obfsParam=&insecure=1&peer=bing.com&upmbps=11#FR 🇫🇷 | @Goodbaye_filtering | EA34EF

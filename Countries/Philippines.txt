@@ -1,0 +1,12 @@
+#profile-title: @Goodbaye_filtering — PHILIPPINES (PH)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/goodbaye_filtering
+#profile-web-page-url: https://github.com/alireza786786/ai-driven-v2ray
+# @Goodbaye_filtering — PHILIPPINES (PH) — 3 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vmess://eyJ2IjpudWxsLCJwcyI6IlBIIPCfh7Xwn4etIHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDZCMTU5OCIsImFkZCI6IjIxNy4xMTkuMTQzLjEwIiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOiJ4bWZobHB5LmNvbSIsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbCwibmFtZSI6IlBIIPCfh7Xwn4etIHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDZCMTU5OCJ9
+vmess://eyJ2IjpudWxsLCJwcyI6IlBIIPCfh7Xwn4etIHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDc2OEVENCIsImFkZCI6IjIxNy4xMTkuMTQzLjEwIiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOm51bGwsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbCwibmFtZSI6IlBIIPCfh7Xwn4etIHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDc2OEVENCJ9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.119.143.9:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#PH 🇵🇭 | @Goodbaye_filtering | 7C6448

@@ -3,27 +3,93 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/goodbaye_filtering
 #profile-web-page-url: https://github.com/alireza786786/ai-driven-v2ray
-# @Goodbaye_filtering — JAPAN (JP) — 20 configs
+# @Goodbaye_filtering — JAPAN (JP) — 86 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@149.22.87.240:443#JP 🇯🇵 | @Goodbaye_filtering | 2459E0
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@149.22.87.241:443#JP 🇯🇵 | @Goodbaye_filtering | 9EF41E
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@149.22.87.204:443#JP 🇯🇵 | @Goodbaye_filtering | 554D18
-vless://7072eeba-94fd-4fb3-92f2-a4506dd84cd8@31.76.91.98:443?security=reality&type=tcp&packetEncoding=xudp&sni=fuji.etherhub.cc&fp=chrome&flow=xtls-rprx-vision&sid=bd6f67b6b2152b45&pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg#JP 🇯🇵 | @Goodbaye_filtering | 890048
-vless://a6be8b6d-3033-4a99-b9bd-75e2ab12cfd0@31.76.91.238:443?security=reality&encryption=none&pbk=OnFi4-dm6Pf7o5CboFwfhbIA539vVtsd7ZYlPnWJVxo&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=japan.selfsteal.com&sid=f336420d3cd15950#JP 🇯🇵 | @Goodbaye_filtering | 72BEEA
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@43.170.8.95:443?fp=chrome&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#JP 🇯🇵 | @Goodbaye_filtering | 645DE6
-vless://81f686e2-0700-4e7d-b3aa-2f7fc544bcc3@ga1data.xyy123.bid:443?flow=xtls-rprx-vision&fp=chrome&pbk=Z7B8VKvjAiBH93XEkHFWCVBfK8Mu5HTLtAwfr5LuYlk&security=reality&sid=00b0389a&sni=www.amzn.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | 08B5EE
-vless://b4caaf57-ad77-4948-a6f5-51b3513799bf@46.250.250.149:2053?fp=chrome&pbk=hieuCHb3HYdDYHmTDyWw2SGqyfo36AVuA-wSiZMdU1M&security=reality&sid=9922313fffed1c63&sni=www.apple.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | CB0C73
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@154.31.114.162:8443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#JP 🇯🇵 | @Goodbaye_filtering | 8EB17B
-vless://871bfce7-8440-4394-8d82-56b51f20fdad@18.183.215.124:28573?alpn=http%252f1.1&flow=xtls-rprx-vision&fp=random&host=www.sony.com&pbk=1DJr9toke7FRuSXjibBVuNvRnLnJnN5kXwUBG6Romzg&security=reality&sid=03653bc03be10c97&sni=www.sony.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | C99F45
-vless://814bd064-544d-4255-a070-5705c03f6da9@3.114.220.22:19645?flow=xtls-rprx-vision&fp=random&host=www.apple.com&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0&security=reality&sid=48050fab&sni=www.apple.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | F984AC
-vless://814bd064-544d-4255-a070-5705c03f6da9@3.114.220.22:18007?flow=xtls-rprx-vision&fp=ios&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0&security=reality&sid=48050fab&sni=www.apple.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | 8451BB
-vless://814bd064-544d-4255-a070-5705c03f6da9@3.114.220.22:19645?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0&security=reality&sid=48050fab&sni=www.apple.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | 68B267
-vless://871bfce7-8440-4394-8d82-56b51f20fdad@18.183.215.124:28573?alpn=http%2F1.1&flow=xtls-rprx-vision&fp=firefox&pbk=1DJr9toke7FRuSXjibBVuNvRnLnJnN5kXwUBG6Romzg&security=reality&sid=03653bc03be10c97&sni=www.sony.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | F54D4A
-vless://871bfce7-8440-4394-8d82-56b51f20fdad@18.183.215.124:28573?flow=xtls-rprx-vision&fp=chrome&pbk=1DJr9toke7FRuSXjibBVuNvRnLnJnN5kXwUBG6Romzg&security=reality&sid=03653bc03be10c97&sni=www.sony.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | 4C5B39
-vless://814bd064-544d-4255-a070-5705c03f6da9@3.114.220.22:19645?flow=xtls-rprx-vision&fp=chrome&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0&security=reality&sid=48050fab&sni=www.apple.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | 147361
-vless://871bfce7-8440-4394-8d82-56b51f20fdad@18.183.215.124:28573?flow=xtls-rprx-vision&fp=edge&host=www.sony.com&path=%2F&pbk=1DJr9toke7FRuSXjibBVuNvRnLnJnN5kXwUBG6Romzg&security=reality&sid=03653bc03be10c97&sni=www.sony.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | F749E0
-vless://814bd064-544d-4255-a070-5705c03f6da9@3.114.220.22:18007?alpn=http%2F1.1&flow=xtls-rprx-vision&fp=chrome&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0&security=reality&sid=48050fab&sni=www.apple.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | A7EEB3
-vless://814bd064-544d-4255-a070-5705c03f6da9@3.114.220.22:10583?flow=xtls-rprx-vision&fp=chrome&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0&security=reality&sid=48050fab&sni=www.apple.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | 02A024
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@152.69.200.216:443?fp=chrome&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#JP 🇯🇵 | @Goodbaye_filtering | 3C8099
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.253.213:5555#JP 🇯🇵 | @Goodbaye_filtering | 355116
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.19:5555#JP 🇯🇵 | @Goodbaye_filtering | 5C8144
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.19.169:5555#JP 🇯🇵 | @Goodbaye_filtering | 1306E4
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.55:5555#JP 🇯🇵 | @Goodbaye_filtering | EBC150
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.9.21:5555#JP 🇯🇵 | @Goodbaye_filtering | 99E83C
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.11.25:5555#JP 🇯🇵 | @Goodbaye_filtering | 88BAA7
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.185:5555#JP 🇯🇵 | @Goodbaye_filtering | EC5E49
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.0.168:5555#JP 🇯🇵 | @Goodbaye_filtering | 1EF7F1
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.27.11:5555#JP 🇯🇵 | @Goodbaye_filtering | 41974C
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#JP 🇯🇵 | @Goodbaye_filtering | 7650AA
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.32.129:5555#JP 🇯🇵 | @Goodbaye_filtering | 376B2F
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@163.8.44.9:19999#JP 🇯🇵 | @Goodbaye_filtering | 1AD0B7
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.31.150:5555#JP 🇯🇵 | @Goodbaye_filtering | DD482C
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@163.8.44.18:19999#JP 🇯🇵 | @Goodbaye_filtering | E4117E
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.189:5555#JP 🇯🇵 | @Goodbaye_filtering | 98A01D
+vmess://eyJhZGQiOiIxNDEuMTEuMTM5LjEwMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiIwODFkYmY1YS1kOGI2LTQwYzgtOTZmOC0zYzRjYTlmNTA0NDIiLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgMkYyRDM3IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjMyNTE1LCJwcyI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDJGMkQzNyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+trojan://UX82473651@94.177.131.173:443?allowInsecure=1&sni=logical-kodiak.otter826.click&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | 0DF4EE
+vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | 358E73
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.34:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#JP 🇯🇵 | @Goodbaye_filtering | C05631
+vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?security=reality&type=tcp&sni=www.microsoft.com&fp=random&flow=xtls-rprx-vision&sid=684c7531e599dec0&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8#JP 🇯🇵 | @Goodbaye_filtering | AA31A8
+vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | 8C2DB5
+vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=safari&host=www.apple.com&path=%2F&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | 6633AA
+trojan://UX82473651@logical-kodiak.otter826.click:443?type=tcp#JP 🇯🇵 | @Goodbaye_filtering | 767B89
+vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&path=%2F%2CJP&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | CD5550
+vmess://eyJ2IjpudWxsLCJwcyI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IENBNTMzNCIsImFkZCI6IjgyLjQ3LjE0OC4yNiIsInBvcnQiOjEyNzAsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjoiIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgQ0E1MzM0In0=
+vmess://eyJhZGQiOiI4Mi40Ny4xNDguMjYiLCJhaWQiOjAsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjEyNzAsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgMDQ1Q0U4Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwibmFtZSI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDA0NUNFOCIsInNjeSI6ImF1dG8ifQ==
+vmess://eyJhZGQiOiIxNjEuMzMuMjAuMjU1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImUwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNSIsImluc2VjdXJlIjoiMCIsIm5hbWUiOiJKUCDwn4ev8J+HtSB8IEBHb29kYmF5ZV9maWx0ZXJpbmcgfCA5OEE0ODkiLCJuZXQiOiJ3cyIsInBhdGgiOiJlMDg1NjUwOC1kNjkzLTQ1MGEtYTA5OS00NTUwOTFkYzRmMjUtdm0iLCJwY3MiOiIiLCJwb3J0Ijo4ODgwLCJwcyI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDk4QTQ4OSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.25:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | 614E8B
+vmess://eyJhZGQiOiI4Mi40Ny4xNDguOCIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTI3MCwicHMiOiJKUCDwn4ev8J+HtSB8IEBHb29kYmF5ZV9maWx0ZXJpbmcgfCA0MzIzRkQiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgNDMyM0ZEIiwic2N5IjoiYXV0byJ9
+trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1&sni=logical-kodiak.otter826.click&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | C75C58
+vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgNTUzQjQxIiwiYWRkIjoiODIuNDcuMTQ4LjYiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
+vmess://eyJ2IjpudWxsLCJwcyI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDdCMTAwRSIsImFkZCI6IjE2My44LjQ0LjE3IiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOm51bGwsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbCwibmFtZSI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDdCMTAwRSJ9
+vmess://eyJhZGQiOiI4Mi40Ny4xNDguMTUiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOm51bGwsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDczNUNENyIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTEzNzEsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgNzM1Q0Q3Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0=
+trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#JP 🇯🇵 | @Goodbaye_filtering | 530347
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.34:52014?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | ED7B82
+vmess://eyJhZGQiOiIxNjEuMzMuMjAuMjU1IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoiMTYxLjMzLjIwLjI1NSIsImlkIjoiZTA4NTY1MDgtZDY5My00NTBhLWEwOTktNDU1MDkxZGM0ZjI1IiwibmFtZSI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IEYyNjgzRSIsIm5ldCI6IndzIiwicGF0aCI6ImUwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNS12bSIsInBvcnQiOjg4ODAsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgRjI2ODNFIiwic2N5IjoiYXV0byIsInNuaSI6bnVsbCwidGxzIjoibm9uZSIsInR5cGUiOm51bGwsInYiOm51bGx9
+trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls&path=/#JP 🇯🇵 | @Goodbaye_filtering | 6E8D9D
+vmess://eyJhZGQiOiI4Mi40Ny4xNDguMzUiLCJhaWQiOjAsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJKUCDwn4ev8J+HtSB8IEBHb29kYmF5ZV9maWx0ZXJpbmcgfCA5N0MwNjQiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#JP 🇯🇵 | @Goodbaye_filtering | AD6B5D
+vmess://eyJ2IjpudWxsLCJwcyI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDA2OTdGNCIsImFkZCI6IjE2My44LjQ0LjE3IiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOiJ4bWZobHB5LmNvbSIsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbCwibmFtZSI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDA2OTdGNCJ9
+vmess://eyJ2IjpudWxsLCJwcyI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDQyMUE0QyIsImFkZCI6IjgyLjQ3LjE0OC4yNCIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6IiIsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbCwibmFtZSI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDQyMUE0QyJ9
+vmess://eyJ2IjpudWxsLCJwcyI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDFFOUY1MiIsImFkZCI6IjgyLjQ3LjE0OC4yNCIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgMUU5RjUyIn0=
+vmess://eyJ2IjpudWxsLCJwcyI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDlGMUU4MSIsImFkZCI6IjE2My44LjQ0LjgiLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgOUYxRTgxIn0=
+vmess://eyJ2IjpudWxsLCJwcyI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IEY1NjQyOSIsImFkZCI6IjE2My44LjQ0LjgiLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgRjU2NDI5In0=
+vmess://eyJhZGQiOiI4Mi40Ny4xNDguMzMiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDlCNDJEMSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTEzNzEsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgOUI0MkQxIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0=
+vmess://eyJhZGQiOiI4Mi40Ny4xNDguNiIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJKUCDwn4ev8J+HtSB8IEBHb29kYmF5ZV9maWx0ZXJpbmcgfCAyNDJFREYiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.7:52014?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | 7BEA1D
+vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgMzZDQjBEIiwiYWRkIjoiODIuNDcuMTQ4LjMzIiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
+vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgRUREQzY1IiwiYWRkIjoiODIuNDcuMTQ4LjM1IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.16:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | 71D9D7
+vmess://eyJ2IjpudWxsLCJwcyI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDQ0RjQwMyIsImFkZCI6IjgyLjQ3LjE0OC4xNyIsInBvcnQiOjEyNzAsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGwsIm5hbWUiOiJKUCDwn4ev8J+HtSB8IEBHb29kYmF5ZV9maWx0ZXJpbmcgfCA0NEY0MDMifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.16:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | 20A0BB
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.197.190:5555#JP 🇯🇵 | @Goodbaye_filtering | 2E5748
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.205:5555#JP 🇯🇵 | @Goodbaye_filtering | 4AAAE2
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.18.202:5555#JP 🇯🇵 | @Goodbaye_filtering | D9A12C
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.89:5555#JP 🇯🇵 | @Goodbaye_filtering | BB3AD6
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.42.226:5555#JP 🇯🇵 | @Goodbaye_filtering | 0ABA16
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.154:5555#JP 🇯🇵 | @Goodbaye_filtering | 528814
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.173:5555#JP 🇯🇵 | @Goodbaye_filtering | F554AD
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.19:5555#JP 🇯🇵 | @Goodbaye_filtering | 556F55
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.14:5555#JP 🇯🇵 | @Goodbaye_filtering | CEDBEE
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.160:5555#JP 🇯🇵 | @Goodbaye_filtering | 4A0C02
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.4.146:5555#JP 🇯🇵 | @Goodbaye_filtering | 1481BE
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.15:5555#JP 🇯🇵 | @Goodbaye_filtering | 0A4EFE
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.10:6666#JP 🇯🇵 | @Goodbaye_filtering | 9FBC75
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.190:5555#JP 🇯🇵 | @Goodbaye_filtering | 2EC390
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.86:6666#JP 🇯🇵 | @Goodbaye_filtering | 4C16E1
+vless://5ace207a-c6e5-4d76-9341-c0726e628fe1@177.3.88.104:46977?flow=xtls-rprx-vision&fp=chrome&pbk=RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0&security=reality&sni=www.amazon.com&type=tcp#JP 🇯🇵 | @Goodbaye_filtering | C203E5
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.1.127:5555#JP 🇯🇵 | @Goodbaye_filtering | 1C3C00
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.41.139:5555#JP 🇯🇵 | @Goodbaye_filtering | 2671D7
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.167:5555#JP 🇯🇵 | @Goodbaye_filtering | B5851B
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.130.59:5555#JP 🇯🇵 | @Goodbaye_filtering | 80E313
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.83:5555#JP 🇯🇵 | @Goodbaye_filtering | 87B79C
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.90:5555#JP 🇯🇵 | @Goodbaye_filtering | 3BCB69
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.230:5555#JP 🇯🇵 | @Goodbaye_filtering | 715FDC
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.170:5555#JP 🇯🇵 | @Goodbaye_filtering | E6FE7D
+vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgOUI1QzMzIiwiYWRkIjoiMTY4LjExMC42My4yNDciLCJwb3J0IjoiODA4MSIsImlkIjoiYzNiZGUyOTYtOGU0NC00YjhjLWEzMjUtNTc3ZDViM2NjN2M4IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiIiLCJwYXRoIjoiL3ZsZXNzIn0=
+vmess://eyJhZGQiOiIxNjguMTEwLjYzLjI0NyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiaG9zdCI6IjE2OC4xMTAuNjMuMjQ3IiwiaWQiOiJjM2JkZTI5Ni04ZTQ0LTRiOGMtYTMyNS01NzdkNWIzY2M3YzgiLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgNkUzMURFIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZsZXNzIiwicG9ydCI6ODA4MSwicHMiOiJKUCDwn4ev8J+HtSB8IEBHb29kYmF5ZV9maWx0ZXJpbmcgfCA2RTMxREUiLCJzY3kiOiJhdXRvIiwidGxzIjoibm9uZSIsInR5cGUiOiIiLCJ2IjoiMiJ9
+vmess://eyJhZGQiOiIxNjguMTEwLjYzLjI0NyIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiYzNiZGUyOTYtOGU0NC00YjhjLWEzMjUtNTc3ZDViM2NjN2M4IiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZsZXNzIiwicG9ydCI6ODA4MSwicHMiOiJKUCDwn4ev8J+HtSB8IEBHb29kYmF5ZV9maWx0ZXJpbmcgfCBDRTYzQzEiLCJzY3kiOiJhdXRvIiwic2VydmljZU5hbWUiOiIiLCJzbmkiOiIxNjguMTEwLjYzLjI0NyIsInRscyI6Im5vbmUiLCJ2IjoiMiIsIm5hbWUiOiJKUCDwn4ev8J+HtSB8IEBHb29kYmF5ZV9maWx0ZXJpbmcgfCBDRTYzQzEifQ==
+vmess://eyJ2IjpudWxsLCJwcyI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IDc1QzdFRCIsImFkZCI6IjE2OC4xMzguNDMuNzUiLCJwb3J0Ijo4MCwiaWQiOiIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii9jY3R2MTMubTN1OCIsInRscyI6Im5vbmUiLCJzbmkiOm51bGwsImZwIjpudWxsLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAR29vZGJheWVfZmlsdGVyaW5nIHwgNzVDN0VEIn0=
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.217:5555#JP 🇯🇵 | @Goodbaye_filtering | 78F51C
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.151:5555#JP 🇯🇵 | @Goodbaye_filtering | 24274E
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#JP 🇯🇵 | @Goodbaye_filtering | 21926D
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.189:5555#JP 🇯🇵 | @Goodbaye_filtering | 43302E
+vmess://eyJ2IjpudWxsLCJwcyI6IkpQIPCfh6/wn4e1IHwgQEdvb2RiYXllX2ZpbHRlcmluZyB8IEE5NDBENiIsImFkZCI6IjE2OC4xMzguNDMuNzUiLCJwb3J0Ijo4MCwiaWQiOiIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6bnVsbCwiaG9zdCI6IjE2OC4xMzguNDMuNzUiLCJhbHBuIjpudWxsLCJwYXRoIjoiL2NjdHYxMy5tM3U4IiwidGxzIjoibm9uZSIsInNuaSI6bnVsbCwiZnAiOm51bGwsIm5hbWUiOiJKUCDwn4ev8J+HtSB8IEBHb29kYmF5ZV9maWx0ZXJpbmcgfCBBOTQwRDYifQ==
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.199.75:5555#JP 🇯🇵 | @Goodbaye_filtering | A55DB8
